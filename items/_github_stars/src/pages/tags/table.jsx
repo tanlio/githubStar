@@ -10,29 +10,37 @@ export default function ({ searchTrigger }) {
       edit: "edit",
     },
     {
-        title: (
-            <>
-                <ToSort title="数量" name="rank" onChange={searchTrigger} />
-            </>
-        ),
+      title: (
+        <>
+          <ToSort title="数量" name="rank" onChange={searchTrigger} />
+        </>
+      ),
       dataIndex: "count",
       render: (text, record) => {
         return (
-            <Space>
-              <a
-                  onClick={() =>
-                      window.open(
-                          `/?label_id=${record.id}`,
-                          `chat:${record.uid}`,
-                          "width=1200,height=900,top=200,left=400"
-                      )
-                  }
-              >
-                {text}
-              </a>
-            </Space>
+          <Space>
+            <a
+              onClick={() =>
+                window.open(
+                  `/?label_id=${record.id}`,
+                  `chat:${record.uid}`,
+                  "width=1200,height=900,top=200,left=400",
+                )
+              }
+            >
+              {text}
+            </a>
+          </Space>
         );
       },
+    },
+    {
+      dataIndex: "create_time",
+      title: "创建时间",
+    },
+    {
+      dataIndex: "update_time",
+      title: "更新时间",
     },
   ];
 
