@@ -1,0 +1,40 @@
+{
+  "name": "vite-react-custom",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev:_github_stars": "vite serve items/_github_stars",
+    "build:_github_stars": "vite build items/_github_stars",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview items/exxon"
+  },
+  "dependencies": {
+    "@ant-design/charts": "^2.0.3",
+    "@reduxjs/toolkit": "^2.0.1",
+    "antd": "^5.21.5",
+    "axios": "^1.6.3",
+    "dayjs": "^1.11.13",
+    "js-md5": "^0.8.3",
+    "qs": "^6.11.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-quill": "^2.0.0",
+    "react-redux": "^9.0.4",
+    "react-router-dom": "^6.21.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react-swc": "^3.5.0",
+    "eslint": "^8.55.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-react-refresh": "^0.4.5",
+    "rc-tween-one": "^3.0.6",
+    "sass": "^1.89.2",
+    "vite": "^7.0.5",
+    "zip-lib": "^1.0.3"
+  }
+}

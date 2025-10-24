@@ -1,0 +1,14 @@
+.chat-message-date-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 0;
+  .chat-message-date {
+    padding: 4px 10px;
+    border-radius: 1000px;
+    background-color: rgba(0, 4, 44, 0.2);
+    font-size: 12px;
+    color: #fff;
+  }
+}

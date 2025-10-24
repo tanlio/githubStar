@@ -1,0 +1,73 @@
+/* 弹性布局 */
+$class: (
+  "d-flex": (
+    "display": "flex",
+  ),
+  "align-center": (
+    "align-items": "center",
+  ),
+  "justify-center": (
+    "justify-content": "center",
+  ),
+  "justify-space-between": (
+    "justify-content": "space-between",
+  ),
+  "flex-column": (
+    "flex-direction": "column",
+  ),
+  "flex-1": (
+    "flex": "1",
+  ),
+);
+
+@each $name, $value in $class {
+  .#{$name} {
+    @each $key, $style in $value {
+      #{$key}: #{$style};
+    }
+  }
+}
+
+.login-page {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-size: contain;
+  background-position: center 5vw;
+  background-repeat: no-repeat;
+  background-color: #f0f2f5;
+  .title {
+    margin: 0;
+    font-size: 33px;
+    font-weight: 700;
+    text-align: center;
+  }
+  .sub-title {
+    margin: 10px 0;
+    font-size: 14px;
+    color: rgba(#000, 0.45);
+    text-align: center;
+  }
+  .content {
+    display: flex;
+    width: 350px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .ant-tabs {
+    padding: 0 10px;
+  }
+
+  .site-form-item-icon {
+    color: #1890ff;
+  }
+}
+
+@media only screen and (max-width: 320px) {
+  .login-page .content {
+    width: 300px;
+  }
+}

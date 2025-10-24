@@ -1,0 +1,49 @@
+.chat-page {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  .content {
+    position: relative;
+    height: 65vh;
+    padding: 20px 12px 20px;
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    overflow-y: auto;
+  }
+
+  .date-wrapper {
+    display: flex;
+    justify-content: center;
+    .data {
+      border-radius: 1000px;
+      padding: 4px 12px;
+      background-color: rgba(0, 0, 0, 0.5);
+      font-size: 14px;
+    }
+  }
+
+  @keyframes offsetY {
+    50% {
+      transform: translateY(4px);
+    }
+  }
+
+  .unread-wrapper {
+    position: absolute;
+    top: 65vh;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .unread {
+      padding: 4px 16px;
+      border-radius: 1000px;
+      font-size: 12px;
+      color: #ff1616;
+      animation: offsetY 1s infinite;
+    }
+  }
+}

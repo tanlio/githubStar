@@ -1,0 +1,12 @@
+.file-horizontal {
+  display: flex;
+}
+.file-vertical {
+  display: flex;
+  .ant-space-item {
+    width: 100%;
+  }
+  .ant-upload {
+    width: 100%;
+  }
+}
