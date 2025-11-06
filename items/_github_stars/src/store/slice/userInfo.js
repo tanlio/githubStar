@@ -45,10 +45,11 @@ const slice = createSlice({
   reducers: {
     updateUserInfo(state, action) {
       const data = action.payload;
-      setToken(data.token)
+      setToken(data.token);
       setStorage("userInfo", data);
       state.avatar_url = data.avatar_url;
       state.nickname = data.nickname;
+      state.username = data.username;
       state.role = data.role;
       state.token = data.token;
     },
